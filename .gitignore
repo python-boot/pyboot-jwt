@@ -1,0 +1,7 @@
+/pyboot_commons_pybatis.egg-info
+logs
+__pycache__
+build
+dist
+pyboot_commons_redis.egg-info
+pyboot_jwt.egg-info
